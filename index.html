@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artech Studio - Arquitectura & Diseño</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="brand">ARTECH</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ARQUITECTURA<br>& DISEÑO</h1>
+            <p class="hero-subtitle">Creando espacios que inspiran</p>
+            <a href="#contacto" class="hero-cta">Iniciar Proyecto</a>
+        </div>
+        <div class="scroll-indicator"></div>
+    </section>
+
+    <!-- Services -->
+    <section id="servicios">
+        <div class="section-header">
+            <div class="section-label">Nuestros Servicios</div>
+            <h2 class="section-title">Transformamos ideas en espacios excepcionales</h2>
+            <p class="section-description">
+                Ofrecemos soluciones arquitectónicas integrales que combinan funcionalidad, 
+                estética y sostenibilidad para crear ambientes únicos.
+            </p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-item">
+                <div class="service-number">01</div>
+                <h3>Diseño Arquitectónico</h3>
+                <p>Proyectos residenciales y comerciales que reflejan tu visión con innovación y precisión técnica.</p>
+            </div>
+
+            <div class="service-item">
+                <div class="service-number">02</div>
+                <h3>Interiorismo</h3>
+                <p>Espacios interiores que equilibran estética contemporánea con funcionalidad práctica.</p>
+            </div>
+
+            <div class="service-item">
+                <div class="service-number">03</div>
+                <h3>Consultoría</h3>
+                <p>Asesoramiento experto en todas las fases del proyecto, desde concepto hasta ejecución.</p>
+            </div>
+
+            <div class="service-item">
+                <div class="service-number">04</div>
+                <h3>Modelado 3D</h3>
+                <p>Visualizaciones fotorrealistas que permiten experimentar el proyecto antes de su construcción.</p>
+            </div>
+
+            <div class="service-item">
+                <div class="service-number">05</div>
+                <h3>Sostenibilidad</h3>
+                <p>Diseños eco-conscientes que minimizan impacto ambiental sin comprometer calidad.</p>
+            </div>
+
+            <div class="service-item">
+                <div class="service-number">06</div>
+                <h3>Dirección de Obra</h3>
+                <p>Supervisión integral garantizando calidad y cumplimiento de plazos en cada proyecto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="proyectos">
+        <div class="section-header">
+            <div class="section-label">Portafolio</div>
+            <h2 class="section-title">Proyectos destacados</h2>
+            <p class="section-description">
+                Una selección de nuestros trabajos más recientes que demuestran 
+                nuestro compromiso con la excelencia arquitectónica.
+            </p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card" onclick="openModal('modal1')">
+                <div class="project-placeholder">Acá ponemos una imagen del proyecto</div>
+                <div class="project-overlay">
+                    <div class="project-category">Residencial</div>
+                    <h3>Casa Moderna</h3>
+                    <p>Diseño minimalista integrando naturaleza y arquitectura contemporánea.</p>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openModal('modal2')">
+                <div class="project-placeholder">Acá ponemos una imagen del proyecto</div>
+                <div class="project-overlay">
+                    <div class="project-category">Comercial</div>
+                    <h3>Oficinas Corporativas</h3>
+                    <p>Espacios de trabajo innovadores que fomentan colaboración y creatividad.</p>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openModal('modal3')">
+                <div class="project-placeholder">Acá ponemos una imagen del proyecto</div>
+                <div class="project-overlay">
+                    <div class="project-category">Interiorismo</div>
+                    <h3>Restaurante Urbano</h3>
+                    <p>Ambiente sofisticado con elementos industriales y toques naturales.</p>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openModal('modal4')">
+                <div class="project-placeholder">Acá ponemos una imagen del proyecto</div>
+                <div class="project-overlay">
+                    <div class="project-category">Residencial</div>
+                    <h3>Villa Mediterránea</h3>
+                    <p>Elegancia clásica reinterpretada con sensibilidad contemporánea.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="nosotros">
+        <div class="about">
+            <div class="about-content">
+                <div class="section-label">Nosotros</div>
+                <h2 class="section-title">25 años transformando el paisaje urbano</h2>
+                <p class="section-description">
+                    Artech Studio es un equipo multidisciplinario de arquitectos, diseñadores e 
+                    ingenieros dedicados a crear proyectos que trascienden lo convencional. 
+                    Nuestra filosofía combina rigor técnico con sensibilidad artística para 
+                    entregar espacios que mejoran la calidad de vida de quienes los habitan.
+                </p>
+
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">250+</div>
+                        <div class="stat-label">Proyectos</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">15</div>
+                        <div class="stat-label">Premios</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Satisfacción</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">25</div>
+                        <div class="stat-label">Años</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-image">A</div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contacto">
+        <div class="section-label">Contacto</div>
+        <h2 class="section-title">Hablemos de tu proyecto</h2>
+        <p class="section-description">
+            Estamos listos para convertir tu visión en realidad. Contáctanos para una consulta inicial.
+        </p>
+
+        <div class="contact-info">
+            <div class="contact-item">
+                <h3>Oficina</h3>
+                <p>Av. Arquitectura 123<br>Ciudad, País 12345</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>Teléfono</h3>
+                <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+            </div>
+
+            <div class="contact-item">
+                <h3>Email</h3>
+                <p><a href="mailto:info@artechstudio.com">info@artechstudio.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals -->
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal1')"></button>
+            <div class="modal-image">Acá ponemos una imagen del proyecto</div>
+            <div class="modal-body">
+                <div class="modal-category">Residencial</div>
+                <h2 class="modal-title">Casa Moderna</h2>
+                <p class="modal-description">
+                    Este proyecto residencial combina la estética minimalista contemporánea con 
+                    elementos naturales para crear un espacio de vida único. La integración del 
+                    entorno natural con líneas arquitectónicas limpias resulta en una vivienda 
+                    que respira tranquilidad y sofisticación.
+                </p>
+                <p class="modal-description">
+                    Grandes ventanales de piso a techo permiten la entrada de luz natural durante 
+                    todo el día, mientras que los materiales sostenibles y el diseño eco-consciente 
+                    minimizan el impacto ambiental sin comprometer el lujo.
+                </p>
+                <div class="modal-details">
+                    <div class="modal-detail-item">
+                        <h4>Ubicación</h4>
+                        <p>Ciudad, País</p>
+                    </div>
+                    <div class="modal-detail-item">
+                        <h4>Año</h4>
+                        <p>2023</p>
+                    </div>
+                    <div class="modal-detail-item">
+                        <h4>Área</h4>
+                        <p>350 m²</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal2')"></button>
+            <div class="modal-image">Acá ponemos una imagen del proyecto</div>
+            <div class="modal-body">
+                <div class="modal-category">Comercial</div>
+                <h2 class="modal-title">Oficinas Corporativas</h2>
+                <p class="modal-description">
+                    Espacio de trabajo innovador diseñado para fomentar la colaboración y la 
+                    creatividad entre equipos. Áreas abiertas se combinan estratégicamente con 
+                    zonas privadas para reuniones, creando un equilibrio perfecto entre 
+                    interacción y concentración.
+                </p>
+                <p class="modal-description">
+                    La iluminación natural, los materiales sostenibles y la integración de 
+                    tecnología de última generación crean un ambiente que impulsa la productividad 
+                    y el bienestar de los empleados.
+                </p>
+                <div class="modal-details">
+                    <div class="modal-detail-item">
+                        <h4>Ubicación</h4>
+                        <p>Centro Financiero</p>
+                    </div>
+                    <div class="modal-detail-item">
+                        <h4>Año</h4>
+                        <p>2024</p>
+                    </div>
+                    <div class="modal-detail-item">
+                        <h4>Área</h4>
+                        <p>1200 m²</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal3')"></button>
+            <div class="modal-image">Acá ponemos una imagen del proyecto</div>
+            <div class="modal-body">
+                <div class="modal-category">Interiorismo</div>
+                <h2 class="modal-title">Restaurante Urbano</h2>
+                <p class="modal-description">
+                    Diseño interior que fusiona elementos industriales con toques naturales para 
+                    crear una atmósfera única y sofisticada. Materiales como madera recuperada, 
+                    metal oxidado y vegetación interior se combinan para ofrecer una experiencia 
+                    gastronómica memorable.
+                </p>
+                <p class="modal-description">
+                    La iluminación cuidadosamente planificada y la acústica optimizada garantizan 
+                    que cada comensal disfrute de un ambiente íntimo sin sacrificar la energía 
+                    vibrante del espacio.
+                </p>
+                <div class="modal-details">
+                    <div class="modal-detail-item">
+                        <h4>Ubicación</h4>
+                        <p>Distrito Gastronómico</p>
+                    </div>
+                    <div class="modal-detail-item">
+                        <h4>Año</h4>
+                        <p>2023</p>
+                    </div>
+                    <div class="modal-detail-item">
+                        <h4>Área</h4>
+                        <p>280 m²</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal4')"></button>
+            <div class="modal-image">Acá ponemos una imagen del proyecto</div>
+            <div class="modal-body">
+                <div class="modal-category">Residencial</div>
+                <h2 class="modal-title">Villa Mediterránea</h2>
+                <p class="modal-description">
+                    Reinterpretación contemporánea de la arquitectura mediterránea clásica. 
+                    Arcos elegantes, terrazas amplias y materiales tradicionales se fusionan 
+                    con comodidades modernas y tecnología inteligente para crear una residencia 
+                    atemporal.
+                </p>
+                <p class="modal-description">
+                    Los espacios fluyen naturalmente entre interior y exterior, aprovechando 
+                    el clima mediterráneo para crear un estilo de vida que celebra la conexión 
+                    con la naturaleza y el lujo relajado.
+                </p>
+                <div class="modal-details">
+                    <div class="modal-detail-item">
+                        <h4>Ubicación</h4>
+                        <p>Costa Mediterránea</p>
+                    </div>
+                    <div class="modal-detail-item">
+                        <h4>Año</h4>
+                        <p>2024</p>
+                    </div>
+                    <div class="modal-detail-item">
+                        <h4>Área</h4>
+                        <p>450 m²</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Studio. Todos los derechos reservados. | 
+        <a href="https://edpweb.vercel.app/" target="_blank" rel="noopener noreferrer">Sitio creado por EDP.web</a></p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+        }
+
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navMenu').classList.remove('active');
+            });
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Modal functions
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        document.querySelectorAll('.modal').forEach(modal => {
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        });
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                document.querySelectorAll('.modal.active').forEach(modal => {
+                    modal.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
